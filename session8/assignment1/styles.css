@@ -1,0 +1,157 @@
+:root {
+  --page-bg: #F4F7F8;
+  --surface-bg: #FFFFFF;
+  --brand: #12546C;
+  --text-heading: #183B42;
+  --text-muted: #64748B;
+  --border-color: #CBD5E1;
+  --badge-bg: #E0F2F1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 20px 48px;
+  background-color: var(--page-bg);
+  color: var(--text-heading);
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-bottom: 36px;
+  padding: 12px 24px;
+  background-color: var(--surface-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+}
+
+.brand {
+  color: var(--brand);
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: var(--text-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: var(--brand);
+}
+
+.nav-links a:focus-visible,
+.brand:focus-visible,
+.card-btn:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.intro {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.page-title {
+  margin: 0 0 8px 0;
+  color: var(--text-heading);
+  font-size: 2.1rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.page-subtitle {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.cards-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.meeting-card {
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background-color: var(--surface-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  text-align: right;
+  overflow-wrap: break-word;
+}
+
+.badge {
+  align-self: flex-start;
+  margin-bottom: 12px;
+  padding: 4px 12px;
+  background-color: var(--badge-bg);
+  color: var(--brand);
+  border-radius: 999px;
+  font-size: 0.825rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.card-title {
+  margin: 0 0 6px 0;
+  color: var(--text-heading);
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.card-description {
+  margin: 0 0 18px 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.card-btn {
+  display: block;
+  width: 100%;
+  margin-top: auto;
+  padding: 10px 16px;
+  background-color: var(--brand);
+  color: var(--surface-bg);
+  border-radius: 8px;
+  font-size: 0.925rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+
+.card-btn:hover {
+  background-color: #0e4356;
+}
