@@ -1,0 +1,119 @@
+:root {
+  --page-bg: #F4F7F8;
+  --card-bg: #FFFFFF;
+  --brand: #12546C;
+  --text-muted: #5F6F78;
+  --badge-bg: #E5F7E8;
+  --badge-text: #237A36;
+  --card-shadow: rgba(18, 84, 108, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 64px 20px;
+  background-color: var(--page-bg);
+  color: var(--text-muted);
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.page {
+  width: 100%;
+}
+
+.workshop-card {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 24px 28px;
+  background-color: var(--card-bg);
+  border: 1.5px solid var(--brand);
+  border-radius: 14px;
+  box-shadow: 0 8px 20px var(--card-shadow);
+  overflow-wrap: break-word;
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 5px 14px;
+  background-color: var(--badge-bg);
+  color: var(--badge-text);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.card-title {
+  margin: 0 0 10px 0;
+  color: var(--brand);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.card-description {
+  margin: 0 0 22px 0;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.card-actions {
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  min-width: 112px;
+  max-width: 100%;
+  margin: 0 0 8px 0;
+  margin-inline-end: 10px;
+  padding: 9px 20px;
+  border: 1.5px solid var(--brand);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn:last-child {
+  margin-inline-end: 0;
+}
+
+.btn-primary {
+  background-color: var(--brand);
+  color: var(--card-bg);
+}
+
+.btn-secondary {
+  background-color: var(--card-bg);
+  color: var(--brand);
+}
+
+.btn-primary:hover {
+  background-color: #0e4356;
+  border-color: #0e4356;
+}
+
+.btn-secondary:hover {
+  background-color: var(--page-bg);
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.card-note {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
