@@ -1,0 +1,140 @@
+:root {
+  --page-bg: #F8FAFC;
+  --col-bg: #F1F5F9;
+  --card-bg: #FFFFFF;
+  --text-heading: #0F172A;
+  --text-desc: #64748B;
+  --border-color: #CBD5E1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 20px 48px;
+  background-color: var(--page-bg);
+  color: var(--text-heading);
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.board-container {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.board-title {
+  margin: 0 0 24px 0;
+  color: var(--text-heading);
+  font-size: 2.15rem;
+  font-weight: 800;
+  line-height: 1.3;
+  text-align: right;
+}
+
+.board-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.board-column {
+  flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  background-color: var(--col-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+}
+
+.col-todo {
+  --col-badge-bg: #DBEAFE;
+  --col-badge-text: #1D4ED8;
+}
+
+.col-progress {
+  --col-badge-bg: #FEF3C7;
+  --col-badge-text: #92400E;
+}
+
+.col-done {
+  --col-badge-bg: #DCFCE7;
+  --col-badge-text: #166534;
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.column-title {
+  margin: 0;
+  color: var(--text-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.column-count {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 8px;
+  background-color: var(--col-badge-bg);
+  color: var(--col-badge-text);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.column-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 16px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  text-align: right;
+  overflow-wrap: break-word;
+}
+
+.task-title {
+  margin: 0 0 6px 0;
+  color: var(--text-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.task-desc {
+  margin: 0 0 12px 0;
+  color: var(--text-desc);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.task-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  background-color: var(--col-badge-bg);
+  color: var(--col-badge-text);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
