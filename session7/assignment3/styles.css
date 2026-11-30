@@ -1,0 +1,127 @@
+:root {
+  --page-bg: #F1F5F9;
+  --card-bg: #FFFFFF;
+  --text-heading: #0F172A;
+  --text-muted: #64748B;
+  --border-thin: #CBD5E1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 48px 20px;
+  background-color: var(--page-bg);
+  color: var(--text-heading);
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.schedule-container {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.page-title {
+  margin: 0 0 8px 0;
+  color: var(--text-heading);
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.page-subtitle {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.meeting-card {
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 20px 24px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-thin);
+  border-right: 5px solid var(--card-accent);
+  border-radius: 12px;
+  text-align: right;
+  overflow-wrap: break-word;
+}
+
+.meeting-card:last-child {
+  margin-bottom: 0;
+}
+
+.card-upcoming {
+  --card-accent: #0369A1;
+  --card-badge-bg: #E0F2FE;
+}
+
+.card-next {
+  --card-accent: #15803D;
+  --card-badge-bg: #DCFCE7;
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 12px;
+  background-color: var(--card-badge-bg);
+  color: var(--card-accent);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.card-title {
+  margin: 0 0 8px 0;
+  color: var(--text-heading);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.card-description {
+  margin: 0 0 6px 0;
+  color: var(--text-muted);
+  font-size: 0.975rem;
+  line-height: 1.6;
+}
+
+.card-time {
+  margin: 0 0 16px 0;
+  color: var(--text-muted);
+  font-size: 0.925rem;
+  line-height: 1.5;
+}
+
+.card-btn {
+  display: inline-block;
+  max-width: 100%;
+  padding: 9px 20px;
+  background-color: var(--card-accent);
+  color: var(--card-bg);
+  border-radius: 8px;
+  font-size: 0.925rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.card-btn:hover {
+  opacity: 0.92;
+}
+
+.card-btn:focus-visible {
+  outline: 3px solid var(--card-accent);
+  outline-offset: 2px;
+}
